@@ -1,0 +1,327 @@
+:root {
+    --bs-primary: #2B897B;
+    --bs-secondary: #6C757D;
+    --bs-primary-rgb: 43, 137, 123;
+    --bs-font-sans-serif: 'Noto Sans CJK';
+}
+
+body {
+    --bs-body-color: #323232;
+}
+
+a {
+    text-decoration: none;
+}
+
+/*-----Bootstrap-----*/
+.btn-primary {
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+    --bs-btn-disabled-border-color: var(--bs-primary);
+
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-disabled-bg: var(--bs-primary);
+
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-active-color: var(--bs-white);
+    --bs-btn-disabled-color: var(--bs-white);
+}
+
+.btn-secondary {
+    --bs-btn-border-color: var(--bs-secondary);
+    --bs-btn-hover-border-color: var(--bs-secondary);
+    --bs-btn-active-border-color: var(--bs-secondary);
+    --bs-btn-disabled-border-color: var(--bs-secondary);
+
+    --bs-btn-bg: var(--bs-secondary);
+    --bs-btn-hover-bg: var(--bs-secondary);
+    --bs-btn-active-bg: var(--bs-secondary);
+    --bs-btn-disabled-bg: var(--bs-secondary);
+
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-active-color: var(--bs-white);
+    --bs-btn-disabled-color: var(--bs-white);
+}
+
+.btn-outline-primary {
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+    --bs-btn-disabled-border-color: var(--bs-primary);
+
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-active-bg: transparent;
+    --bs-btn-disabled-bg: transparent;
+
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-hover-color: var(--bs-primary);
+    --bs-btn-active-color: var(--bs-primary);
+    --bs-btn-disabled-color: var(--bs-primary);
+}
+
+.btn-outline-secondary {
+    --bs-btn-border-color: var(--bs-secondary);
+    --bs-btn-hover-border-color: var(--bs-secondary);
+    --bs-btn-active-border-color: var(--bs-secondary);
+    --bs-btn-disabled-border-color: var(--bs-secondary);
+
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-active-bg: transparent;
+    --bs-btn-disabled-bg: transparent;
+
+    --bs-btn-color: var(--bs-secondary);
+    --bs-btn-hover-color: var(--bs-secondary);
+    --bs-btn-active-color: var(--bs-secondary);
+    --bs-btn-disabled-color: var(--bs-secondary);
+}
+
+.form-check-input:checked {
+    border-color: var(--bs-primary);
+    background-color: var(--bs-primary);
+}
+
+/*-----Customize-----*/
+.bar-start {
+    position: relative;
+    padding-left: 1rem;
+}
+
+.bar-start::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.3125rem;
+    height: 100%;
+    border-radius: 1rem;
+    background: #D9D9D9;
+}
+
+.block-title {
+    line-height: 2;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.image-item {
+    position: relative;
+    display: inline-block;
+}
+
+.image-item-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+}
+
+.image-item>img {
+    max-width: 100%;
+}
+
+/*-----圖形驗證碼-----*/
+.captchaImage {
+    width: 120px;
+    height: 48px;
+    border: 1px solid #CCCCCC;
+    border-left: none;
+}
+
+/*-----訂單狀態-----*/
+.status-circle,
+.status-line,
+.status-time {
+    position: absolute;
+    top: 50%;
+}
+
+.status-circle,
+.status-line {
+    transform: translateY(-50%);
+    background: gray;
+}
+
+.status-circle {
+    left: calc(50% - 10px);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.status-line {
+    left: calc(-50% + 10px);
+    transition: width 0.3s;
+    width: calc(100% - 10px);
+    height: 2px;
+}
+
+.status-time {
+    left: calc(40% - 10px);
+    transform: translateY(23%);
+    font-size: 14px;
+}
+
+.status-circle.active,
+.status-line.active {
+    background: var(--bs-primary);
+}
+
+/*-----待確定是否要保留-----*/
+.clickable { cursor: pointer; }
+.page-margin{margin: auto;margin-top: 20px;}
+
+.star-active {
+    background-image: url('@/assets/img/navy/star_active.svg');
+    background-size: cover; /* 或 contain */
+    background-repeat: no-repeat; /* 防止背景圖片重複 */
+    background-position: center; /* 將背景圖片置中 */
+}
+
+.star-unactive {
+    background-image: url('@/assets/img/navy/star_unactive.svg');
+    background-size: cover; /* 或 contain */
+    background-repeat: no-repeat; /* 防止背景圖片重複 */
+    background-position: center; /* 將背景圖片置中 */
+}
+
+.people {
+    background-image: url('@/assets/img/navy/people.svg');
+    background-size: cover; /* 或 contain */
+    background-repeat: no-repeat; /* 防止背景圖片重複 */
+    background-position: center; /* 將背景圖片置中 */
+}
+
+.wrap-text {
+    word-wrap: break-word; /* 讓長字串自動換行 */
+    white-space: normal; /* 讓空格正常換行 */
+    overflow-wrap: break-word; /* 新版屬性，兼容性更好 */
+}
+
+/*-----Bootstrap有類似的class可替換-----*/
+.color-white {
+    color: #FFF !important;
+}
+
+.no-wrap {
+    white-space: nowrap;
+}
+
+.text-align-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.font-bold {
+    font-weight: bold;
+}
+
+/*-----舊頁面使用-----*/
+.w-5 {
+    width: 5%;
+}
+
+.fs-8 {
+    font-size: 0.75rem;
+}
+
+.font {
+    font-family: 'Noto Sans CJK';
+}
+
+.font-number {
+    font-family: 'AvantGarde';
+}
+
+.font-size-13pt {
+    font-size: 13pt;
+}
+
+.font-size-14pt {
+    font-size: 14pt;
+}
+
+.font-size-14 {
+    font-size: 14px;
+}
+
+.font-size-15pt {
+    font-size: 15pt;
+}
+
+.font-size-16pt {
+    font-size: 16pt;
+}
+
+.font-size-16 {
+    font-size: 16px;
+}
+
+.font-size-18 {
+    font-size: 18px;
+}
+
+.font-size-20 {
+    font-size: 20px;
+}
+
+.font-size-24 {
+    font-size: 24px;
+}
+
+.word-wrap-break {
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.priceColor {
+    color: #Ef5D35;
+    font-weight: bold;
+}
+
+.search-btn-img {
+    width: 30px;
+    height: 30px;
+}
+
+.checkbox-enlarge {
+    flex: none;
+    width: 25px;
+    height: 25px;
+}
+
+img.clickable {
+    width: 30px;
+}
+
+.page {
+    padding-bottom: 0;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bolder;
+    margin-top: 3px;
+    margin-bottom: 5px;
+    padding-top: 1rem;
+    padding-bottom: 15px;
+    padding-left: 0px;
+    background-color: #ffffff;
+    position: relative;
+}
+
+.page-title .back {
+    position: absolute;
+    left: 2rem;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}

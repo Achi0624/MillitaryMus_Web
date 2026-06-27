@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+	<link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script src="js/jquery-3.5.1.min.js"></script>
+    <title>陸軍服裝供售站</title>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const val = urlParams.get('val');
+        $(function() {
+            if (val) {
+                $.ajax({
+                    type: "POST",
+                    url: "/api/public/icashpay/create-order-encrypt",
+                    data: {
+                        encryptText: val
+                    },
+                    dataType: "json",
+                    async: false,
+                    success: function(res) {
+                        if (res.code == 0) {
+                            var redirectUrl = res.iCashAppUrl;
+                            setTimeout(window.location.replace(redirectUrl), 1000);
+                        }
+                    },
+                    error: function() {
+                        back();
+                    }
+                });
+            } else {
+                back();
+            }
+        });
+
+        function back() {
+            let url = "whafec://" + location.hostname;
+            if (location.port) {
+                url += ":" + location.port;
+            }
+            url += "/paycancel";
+            location.href = url;
+        }
+    </script>
+</head>
+<body>
+<h1>iCashPay交易確認中...</h1>
+</body>
+</html>

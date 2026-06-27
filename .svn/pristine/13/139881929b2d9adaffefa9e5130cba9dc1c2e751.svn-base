@@ -1,0 +1,28 @@
+body {
+    font-size: 16px;
+}
+
+#pay-btn-row {
+    text-align: center;
+    display: none;
+    padding: 16px;
+}
+
+.btn-pay {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 6px 48px;
+    background-color: #5f8dda;
+    border: 0.8px solid #5f8dda;
+    border-radius: 6px;
+    line-height: 1.5;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+}
+
+button:not(:disabled) {
+    cursor: pointer;
+}

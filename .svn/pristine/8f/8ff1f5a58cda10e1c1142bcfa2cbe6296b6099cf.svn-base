@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+	<link rel="icon" type="image/x-icon" href="<%= BASE_URL %>favicon.ico" />
+	<title>國家軍事博物館</title>
+</head>
+<body>
+	<noscript>
+		<strong>抱歉！本站需要啟用JavaScript，請啟用後，重新整理畫面再度瀏覽此網站，謝謝。</strong>
+	</noscript>
+	<div id="app"></div>
+</body>
+</html>

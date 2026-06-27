@@ -1,0 +1,51 @@
+<template>
+    <div :id="props.id" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1">
+        <div class="modal-dialog modal-dialog-scrollable" :class="props.dialogClass">
+            <div class="modal-content">
+                <div class="modal-header" :class="props.headerClass">
+                    <h5 class="modal-title">{{ props.title }}</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <slot name="body" />
+                </div>
+                <div class="modal-footer">
+                    <slot name="footer" />
+                </div>
+            </div>
+        </div>
+    </div>
+</template>
+
+<script setup>
+import { defineProps, onMounted } from 'vue';
+
+const props = defineProps({
+    id: {
+        required: true,
+        type: String
+    },
+    title: {
+        required: true,
+        type: String
+    },
+    dialogClass: {
+        type: String,
+        default: ''
+    },
+    headerClass: {
+        type: String,
+        default: ''
+    },
+    onHidden: {
+        type: Function,
+        default: () => { }
+    }
+});
+
+onMounted(() => {
+    document.getElementById(props.id).addEventListener('hidden.bs.modal', () => {
+        props.onHidden();
+    });
+});
+</script>
